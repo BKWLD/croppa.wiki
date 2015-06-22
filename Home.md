@@ -1,1 +1,1 @@
-Welcome to the croppa wiki!
+See the sidebar for sub pages.

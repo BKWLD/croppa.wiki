@@ -26,8 +26,7 @@ Croppa::url('/uploads/01/02/file.jpg', 200, 100);
 ```php
 'src_dir' => public_path().'/images',
 'crops_dir' => public_path().'/images/thumbs',
-'path' => 'images/thumbs/(.*)$',
-'url_prefix' => '/images/thumbs/',
+'path' => 'images/(?:thumbs/)?(.*)$',
 ```
 
 #### Usage
@@ -44,7 +43,7 @@ Croppa::url('/images/file.jpg', 200, 100);
 
 #### Config
 ```php
-'src_dir' => storage_path().'/app',
+'src_dir' => storage_path().'/app/images',
 'crops_dir' => public_path().'/images',
 'path' => 'images/(.*)$',
 ```

@@ -5,8 +5,8 @@
 
 #### Config
 ```php
-'src_dir'   => public_path().'/uploads',
-'crops_dir' => public_path().'/uploads',
+'src_dir'   => public_path('uploads'),
+'crops_dir' => public_path('uploads'),
 'path'      => 'uploads/(.*)$',
 ```
 
@@ -24,8 +24,8 @@ Croppa::url('/uploads/01/02/file.jpg', 200, 100);
 
 #### Config
 ```php
-'src_dir'    => public_path().'/images',
-'crops_dir'  => public_path().'/images/thumbs',
+'src_dir'    => public_path('images'),
+'crops_dir'  => public_path('images/thumbs'),
 'path'       => 'images/(?:thumbs/)?(.*)$',
 'url_prefix' => '/images/thumbs/',
 ```
@@ -44,8 +44,8 @@ Croppa::url('/images/file.jpg', 200, 100);
 
 #### Config
 ```php
-'src_dir'   => storage_path().'/app/images',
-'crops_dir' => public_path().'/images',
+'src_dir'   => storage_path('app/images'),
+'crops_dir' => public_path('images'),
 'path'      => 'images/(.*)$',
 ```
 

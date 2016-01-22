@@ -40,7 +40,7 @@ Croppa::url('/images/file.jpg', 200, 100);
 ## Src outside of doc root
 
 * Source files in `/www/storage/app/`
-* Crops should be created in `/www/public/images/thumbs/`
+* Crops should be created in `/www/public/images/`
 
 #### Config
 ```php
